@@ -54,7 +54,7 @@ public class SweetBoyScreen extends Screen {
 
     @Override
     protected void init() {
-        left = (width - W) / 2;
+        left = width - W - 10;
         top = (height - H) / 2;
 
         int bw = 98;
@@ -87,9 +87,8 @@ public class SweetBoyScreen extends Screen {
 
     @Override
     public void render(GuiGraphics g, int mouseX, int mouseY, float partialTick) {
-        this.renderBackground(g);
 
-        g.fill(left, top, left + W, top + H, 0xE0201828);
+        g.fill(left, top, left + W, top + H, 0x90201828);
         g.renderOutline(left, top, W, H, 0xFFFF8FC8);
 
         Component name = Component.translatable("entity.sweetboy.sweet_boy");
